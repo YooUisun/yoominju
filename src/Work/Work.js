@@ -86,7 +86,7 @@ const workData = [
   {
     id: 13,
     src: process.env.PUBLIC_URL + "/img/WorksMain/True happiness.webp",
-    title: "진정한 행복 \nTrue happiness \nwahres Glück",
+    title: "진정한 행복 \nTrue happiness \nwahres Glück",
     year: "2022",
   },
   {
@@ -190,10 +190,11 @@ const workData = [
   {
     id: 30,
     src: process.env.PUBLIC_URL + "/img/WorksMain/Mosun.webp",
-    title:"Mosun",
-    year:"2025",
+    title: "Mosun",
+    year: "2025",
   },
 ];
+
 const layouts = {
   lg: [
     // 첫 번째 줄
@@ -239,44 +240,36 @@ const layouts = {
   ],
 
   sm: [
-    // 첫 번째 줄
-    { i: "1", x: 0, y: 1, w: 4.5, h: 8 }, // Schritte² - Young Berlin Artists– Group Exhibition at Art Week Berlin
-    { i: "2", x: 6, y: 1.5, w: 6, h: 5 }, // Sorgenkissenl
-    { i: "3", x: 7, y: 3, w: 5, h: 10 }, // 나를 담는 모든 동그라미들을 위하여...
-    { i: "4", x: 0, y: 7.5, w: 6, h: 5 }, // 1st Seoul International Fireworks Festivalr
-    { i: "5", x: 0, y: 5, w: 5, h: 9 }, // Sie schweben leicht, setzen sich dann ab und werden schwer
-    { i: "6", x: 6, y: 5, w: 6, h: 6 }, // Cup - Sie schweben leicht, setzen sich dann ab und werden schwer
-    { i: "7", x: 0, y: 13, w: 5, h: 5 }, // Joyfulling waiting 13 Crackle by 1, 2
-    { i: "8", x: 9, y: 13, w: 6, h: 4 }, // 1, 2
-
-    // 두 번째 줄
-    { i: "9", x: 0, y: 15, w: 6, h: 6 }, // Words
-    { i: "10", x: 7, y: 18, w: 6, h: 5 }, // sch
-    { i: "11", x: 9, y: 20, w: 5.5, h: 7 }, // Inneres
-    { i: "12", x: 0, y: 36.5, w: 5, h: 4 }, // Re:Fusion
-    { i: "13", x: 9, y: 37, w: 4.5, h: 3 }, // True happiness
-    { i: "14", x: 0, y: 40, w: 7, h: 9.5 }, // die Spuren des Tages
-    { i: "17", x: 9, y: 44, w: 5, h: 3 }, // Sleeping Promises, 2022
-    { i: "18", x: 0.6, y: 48, w: 12, h: 7 }, // Der Tag, 2022
-
-    // 세 번째 줄
-    { i: "15", x: 9, y: 57, w: 4, h: 4.5 }, // Butter Butter Projekt, 2020
-    { i: "16", x: 0, y: 57, w: 7, h: 4.5 }, // Alles in Butter, 2020
-    { i: "19", x: 1, y: 60, w: 5, h: 5 }, // 폭발 II, 2019
-    { i: "20", x: 6, y: 61.8, w: 5, h: 6.7 }, // 폭발, 2019
-    { i: "22", x: 0.3, y: 63, w: 11, h: 7 }, // Der Raum
-    { i: "21", x: 9, y: 76, w: 4, h: 6.6 }, // Die Pandemie, 2019
-    { i: "23", x: 0, y: 77.7, w: 7.8, h: 2 }, // Das Hinterhaus
-
-    { i: "24", x: 6, y: 80, w: 8, h: 3 }, // Alles Okay
-    { i: "25", x: 0, y: 85, w: 4, h: 6 }, // 0-200
-
-    // 다섯 번째 줄
-    { i: "26", x: 10, y: 88, w: 7, h: 5 }, // Sa Jin Kwan
-    { i: "27", x: 1, y: 93, w: 3, h: 4.2 }, // ASYAAF
-    { i: "28", x: 4, y: 93, w: 3, h: 4 }, // Daum Festival
-    { i: "29", x: 9, y: 94, w: 11, h: 8 }, // 열아홉(18)
-    { i: "30", x: 0, y: 1, w: 8, h: 12 }, //Mosun(2025)
+    { i: "30", x: 0, y: 1, w: 9, h: 5.3 },
+    { i: "1", x: 6, y: 6.8, w: 6, h: 8.1 },
+    { i: "2", x: 7, y: 15.4, w: 5, h: 3.9 },
+    { i: "3", x: 0, y: 7.5, w: 6, h: 8.9 },
+    { i: "4", x: 0, y: 16.9, w: 5, h: 3.8 },
+    { i: "5", x: 6, y: 19.8, w: 6, h: 8.4 },
+    { i: "6", x: 0, y: 21.2, w: 5, h: 4.5 },
+    { i: "7", x: 6, y: 28.7, w: 6, h: 4.8 },
+    { i: "8", x: 0, y: 26.2, w: 6, h: 3.9 },
+    { i: "9", x: 6, y: 34, w: 6, h: 6.9 },
+    { i: "10", x: 6.5, y: 41.4, w: 5.5, h: 3.8 },
+    { i: "11", x: 0, y: 33, w: 5, h: 5.9 },
+    { i: "12", x: 7.5, y: 45.7, w: 4.5, h: 3.2 },
+    { i: "13", x: 0, y: 45.7, w: 7, h: 6.5 },
+    { i: "14", x: 7, y: 57, w: 5, h: 6.2 },
+    { i: "15", x: 0, y: 57, w: 7, h: 5.8 },
+    { i: "16", x: 7, y: 49.4, w: 5, h: 3.3 },
+    { i: "17", x: 0, y: 63.7, w: 12, h: 5.5 },
+    { i: "18", x: 0.5, y: 69.7, w: 7, h: 3.9 },
+    { i: "19", x: 0, y: 79.7, w: 5, h: 6.1 },
+    { i: "20", x: 7, y: 79.7, w: 5, h: 6.1 },
+    { i: "21", x: 0.3, y: 86.3, w: 11, h: 11.6 },
+    { i: "22", x: 4.2, y: 74.1, w: 7.8, h: 5.1 },
+    { i: "23", x: 4, y: 98.4, w: 8, h: 5.1 },
+    { i: "24", x: 0, y: 104, w: 6.5, h: 3.7 },
+    { i: "25", x: 7, y: 104, w: 5, h: 5.9 },
+    { i: "26", x: 0, y: 108.2, w: 6, h: 4 },
+    { i: "27", x: 6.5, y: 110.4, w: 4.5, h: 5.2 },
+    { i: "28", x: 2, y: 116.1, w: 8, h: 8.8 },
+    { i: "29", x: 1, y: 125.4, w: 11, h: 6.3 },
   ],
 };
 
